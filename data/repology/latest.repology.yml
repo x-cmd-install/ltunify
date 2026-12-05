@@ -1,19 +1,5 @@
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: ltunify
   binnames:
     - ltunify
@@ -26,69 +12,6 @@
     - stappers@debian.org
   categories:
     - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - misc
-- repo: slackbuilds
-  srcname: misc/ltunify
-  visiblename: misc/ltunify
-  version: "0.3"
-  origversion: null
-  status: newest
-  categories:
-    - misc
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - misc
-- repo: alpine_3_17
-  subrepo: community
-  srcname: ltunify
-  binname: ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-r1
-  status: newest
-  summary: Logitech Unifying tool for Linux
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - GPL-3.0-or-later
 - repo: alpine_3_18
   subrepo: community
   srcname: ltunify
@@ -232,20 +155,6 @@
     - alpine@ptrcnull.me
   licenses:
     - GPL-3.0-or-later
-- repo: fedora_41
-  subrepo: release
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.1"
-  origversion: 0.1-24.fc41
-  status: outdated
-  summary: Command line utility for Logitech Unifying Receiver
-  licenses:
-    - GPLv3+
-  categories:
-    - Unspecified
 - repo: alt_p11
   srcname: ltunify
   binnames:
@@ -316,6 +225,20 @@
     - stappers@debian.org
   categories:
     - misc
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - misc
 - repo: debian_13
   subrepo: trixie/main
   srcname: ltunify
@@ -372,20 +295,6 @@
     - stappers@debian.org
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - misc
 - repo: exherbo
   subrepo: heirecka
   srcname: input/ltunify
@@ -398,22 +307,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - input
-- repo: fedora_39
-  subrepo: release
-  srcname: ltunify
-  binnames:
-    - ltunify
-    - ltunify-debuginfo
-    - ltunify-debugsource
-  visiblename: ltunify
-  version: "0.1"
-  origversion: 0.1-21.fc39
-  status: outdated
-  summary: Command line utility for Logitech Unifying Receiver
-  licenses:
-    - GPLv3+
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: ltunify
@@ -424,6 +317,20 @@
   visiblename: ltunify
   version: "0.1"
   origversion: 0.1-23.fc40
+  status: outdated
+  summary: Command line utility for Logitech Unifying Receiver
+  licenses:
+    - GPLv3+
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.1"
+  origversion: 0.1-24.fc41
   status: outdated
   summary: Command line utility for Logitech Unifying Receiver
   licenses:
@@ -552,6 +459,31 @@
     - fallback-mnt-nix@repology
   licenses:
     - GPL-3.0-or-later
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1build1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - universe/misc
+- repo: nix_stable_26_11
+  srcname: ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: null
+  status: newest
+  summary: Tool for working with Logitech Unifying receivers and devices
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: ltunify
   visiblename: ltunify
@@ -578,7 +510,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: ltunify
   binnames:
     - ltunify
@@ -592,7 +524,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: ltunify
   binnames:
     - ltunify
@@ -625,6 +557,70 @@
     - stappers@debian.org
   categories:
     - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - misc
+- repo: slackbuilds
+  srcname: misc/ltunify
+  visiblename: misc/ltunify
+  version: "0.3"
+  origversion: null
+  status: newest
+  categories:
+    - misc
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: ltunify
@@ -697,20 +693,6 @@
     - universe/misc
 - repo: ubuntu_26_10
   subrepo: stonking/universe
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1build1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
   srcname: ltunify
   binnames:
     - ltunify
