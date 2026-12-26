@@ -1,5 +1,5 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: ltunify
   binnames:
     - ltunify
@@ -12,6 +12,97 @@
     - stappers@debian.org
   categories:
     - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - utils
+- repo: nix_stable_24_11
+  srcname: ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: null
+  status: newest
+  summary: Tool for working with Logitech Unifying receivers and devices
+  maintainers:
+    - ab@fmap.me
+  licenses:
+    - GPL-3.0-or-later
+- repo: aur
+  srcname: ltunify
+  binname: ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  summary: Tool for working with Logitech Unifying receivers and devices
+  maintainers:
+    - martchus@aur
+  licenses:
+    - unknown
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - utils
+- repo: aur
+  srcname: ltunify-git
+  binname: ltunify-git
+  visiblename: ltunify-git
+  version: 0.2.22.gc3a263f
+  origversion: 0.2.22.gc3a263f-2
+  status: rolling
+  summary: A command-line tool to pair Logitech Unifying devices
+  maintainers:
+    - lekensteyn@aur
+  licenses:
+    - GPL
 - repo: alpine_3_18
   subrepo: community
   srcname: ltunify
@@ -129,6 +220,32 @@
     - alpine@ptrcnull.me
   licenses:
     - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ltunify
+  binname: ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-r3
+  status: newest
+  summary: Logitech Unifying tool for Linux
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ltunify
+  binname: ltunify-udev
+  visiblename: ltunify-udev
+  version: "0.3"
+  origversion: 0.3-r3
+  status: newest
+  summary: Logitech Unifying tool for Linux (udev rules)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - GPL-3.0-or-later
 - repo: alpine_edge
   subrepo: community
   srcname: ltunify
@@ -187,30 +304,6 @@
     - GPL-3.0-or-later
   categories:
     - Other
-- repo: aur
-  srcname: ltunify
-  binname: ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  summary: Tool for working with Logitech Unifying receivers and devices
-  maintainers:
-    - martchus@aur
-  licenses:
-    - unknown
-- repo: aur
-  srcname: ltunify-git
-  binname: ltunify-git
-  visiblename: ltunify-git
-  version: 0.2.22.gc3a263f
-  origversion: 0.2.22.gc3a263f-2
-  status: rolling
-  summary: A command-line tool to pair Logitech Unifying devices
-  maintainers:
-    - lekensteyn@aur
-  licenses:
-    - GPL
 - repo: debian_11
   subrepo: bullseye/main
   srcname: ltunify
@@ -283,6 +376,20 @@
     - misc
 - repo: devuan_4_0
   subrepo: chimaera/main
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: ltunify
   binnames:
     - ltunify
@@ -415,17 +522,6 @@
     - ab@fmap.me
   licenses:
     - GPL-3.0-or-later
-- repo: nix_stable_24_11
-  srcname: ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: null
-  status: newest
-  summary: Tool for working with Logitech Unifying receivers and devices
-  maintainers:
-    - ab@fmap.me
-  licenses:
-    - GPL-3.0-or-later
 - repo: nix_stable_25_05
   srcname: ltunify
   visiblename: ltunify
@@ -459,20 +555,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - GPL-3.0-or-later
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1build1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - universe/misc
 - repo: nix_stable_26_11
   srcname: ltunify
   visiblename: ltunify
@@ -540,87 +622,9 @@
 - repo: pld
   srcname: ltunify
   visiblename: ltunify
-  version: "0.2"
-  origversion: 0.2-2
-  status: outdated
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
   version: "0.3"
   origversion: 0.3-1
   status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: ltunify
-  binnames:
-    - ltunify
-  visiblename: ltunify
-  version: "0.3"
-  origversion: 0.3-1
-  status: newest
-  maintainers:
-    - anthony@acperkins.com
-    - stappers@debian.org
-  categories:
-    - misc
-- repo: slackbuilds
-  srcname: misc/ltunify
-  visiblename: misc/ltunify
-  version: "0.3"
-  origversion: null
-  status: newest
-  categories:
-    - misc
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: ltunify
@@ -705,3 +709,41 @@
     - stappers@debian.org
   categories:
     - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: ltunify
+  binnames:
+    - ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1build1
+  status: newest
+  maintainers:
+    - anthony@acperkins.com
+    - stappers@debian.org
+  categories:
+    - universe/misc
+- repo: vaur
+  srcname: ltunify
+  binname: ltunify
+  visiblename: ltunify
+  version: "0.3"
+  origversion: 0.3-1
+  status: newest
+  summary: Tool for working with Logitech Unifying receivers and devices
+  maintainers:
+    - martchus@aur
+  licenses:
+    - unknown
+- repo: vaur
+  srcname: ltunify-git
+  binname: ltunify-git
+  visiblename: ltunify-git
+  version: 0.2.22.gc3a263f
+  origversion: 0.2.22.gc3a263f-2
+  status: rolling
+  summary: A command-line tool to pair Logitech Unifying devices
+  maintainers:
+    - lekensteyn@aur
+  licenses:
+    - GPL
